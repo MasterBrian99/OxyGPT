@@ -1,0 +1,54 @@
+# Build and environment outputs
+/target/
+/.venv/
+.env
+.cache/
+
+# Local corpus and generated data (raw, normalized, tokenizer, shards, reports)
+/tinystories/
+/data/
+/artifacts/
+/checkpoints/
+/experiments/
+/benchmarks/
+/outputs/
+/runs/
+
+# Generated model weights, checkpoints, and binary data
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.bin
+!tests/fixtures/shards_mini/*.bin
+*.bigram
+*.npy
+*.npz
+*.arrow
+*.parquet
+*.sqlite
+*.db
+*.log
+*.tmp
+
+# Python tooling caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Editor and OS noise
+.DS_Store
+Thumbs.db
+!tests/fixtures/gpt_mini/reference.safetensors
+!tests/fixtures/gpt_mini/parity.safetensors
+!tests/fixtures/generation_mini/model.safetensors
+
+!tests/fixtures/llama_mini/reference.safetensors
+!tests/fixtures/llama_mini/parity.safetensors
