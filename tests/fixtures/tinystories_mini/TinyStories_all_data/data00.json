@@ -1,0 +1,20 @@
+[
+  {
+    "story": "Once upon a time, a tiny fox found a red ball.\nShe rolled it home to her den.",
+    "instruction": {"prompt:": "Write a tiny story."},
+    "summary": "A fox finds a ball.",
+    "source": "GPT-4"
+  },
+  {
+    "story": "A small bird sang on a wire. \"Hello!\" said the bird.",
+    "instruction": {"prompt:": "Write a tiny story."},
+    "summary": "A bird sings.",
+    "source": "GPT-3.5"
+  },
+  {
+    "story": "Milo the mouse shared his cheese with a hungry cat.",
+    "instruction": {"prompt:": "Write a tiny story."},
+    "summary": "A mouse shares.",
+    "source": "GPT-4"
+  }
+]

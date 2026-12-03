@@ -1,0 +1,25 @@
+[
+  {
+    "story": "Once upon a time, a tiny fox found a red ball.\nShe rolled it home to her den.",
+    "instruction": {"prompt:": "Write a tiny story."},
+    "summary": "Duplicate of first story.",
+    "source": "GPT-4"
+  },
+  {
+    "story": "",
+    "instruction": {},
+    "summary": "Empty story.",
+    "source": "GPT-3.5"
+  },
+  {
+    "story": "Zoë saw a 🐢 near the pond.\n\tIt smiled.",
+    "instruction": {},
+    "summary": "Unicode example.",
+    "source": "GPT-4",
+    "extra": 1
+  },
+  {
+    "summary": "No story field.",
+    "source": "GPT-4"
+  }
+]

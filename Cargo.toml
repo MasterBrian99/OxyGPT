@@ -1,6 +1,7 @@
 [workspace]
 members = [
     "crates/core",
+    "crates/dataset",
 ]
 resolver = "3"
 
