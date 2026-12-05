@@ -2,6 +2,7 @@
 members = [
     "crates/core",
     "crates/dataset",
+    "crates/tokenizer",
 ]
 resolver = "3"
 
