@@ -1,0 +1,15 @@
+[package]
+name = "tiny-tokenize"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+oxygpt-tokenizer = { path = "../../crates/tokenizer" }
+serde = "1"
+serde_json = "1"
+
+[dev-dependencies]
+tempfile = "3"
