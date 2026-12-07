@@ -4544,6 +4544,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "oxygpt-shards"
+version = "0.1.0"
+dependencies = [
+ "hex",
+ "memmap2",
+ "oxygpt-tokenizer",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "oxygpt-tokenizer"
 version = "0.1.0"
 dependencies = [
