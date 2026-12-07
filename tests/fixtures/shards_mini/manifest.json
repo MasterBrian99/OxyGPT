@@ -1,0 +1,191 @@
+{
+  "format_version": 1,
+  "tool": "orvaxis-tiny-data",
+  "operation": "shard",
+  "tokenizer": {
+    "path": "tests/fixtures/tokenizer_mini/tokenizer.json",
+    "bytes": 9288,
+    "sha256": "09823510c55f1f9740d9ff5683a7ce07d56eec771a966e2b1e99c6cea9c46fc3",
+    "vocab_size": 320,
+    "special_tokens": {
+      "<bos>": 2,
+      "<eos>": 3,
+      "<pad>": 0,
+      "<unk>": 1
+    },
+    "eos_token_id": 3
+  },
+  "encoding": {
+    "dtype": "uint16",
+    "byte_order": "little",
+    "bytes_per_token": 2,
+    "story_separator": "<eos>",
+    "story_separator_id": 3,
+    "bos_inserted": false,
+    "cross_story_attention": true,
+    "shard_boundary": "story",
+    "shard_target_tokens": 64,
+    "windows_within_shard": true
+  },
+  "splits": {
+    "train": {
+      "source": {
+        "path": "tests/fixtures/tokenizer_mini/train.jsonl",
+        "bytes": 1349,
+        "sha256": "6c600e9816d615ccc8dbfd7a4d70d6292d3c16d86cd31ce339f9a900b55d04d6",
+        "records": 16
+      },
+      "token_count": 612,
+      "unknown_token_count": 0,
+      "shard_count": 15,
+      "shards": [
+        {
+          "index": 0,
+          "file": "train-0000.bin",
+          "tokens": 45,
+          "bytes": 90,
+          "sha256": "a96b98ff3fd0d6a3ddd40f1b97365028d7145aa9df40e344a634e4868847fdbd"
+        },
+        {
+          "index": 1,
+          "file": "train-0001.bin",
+          "tokens": 49,
+          "bytes": 98,
+          "sha256": "0713357162d5842c8a1949cd868f3c5afab465484f346fc0d3a034114e08d37c"
+        },
+        {
+          "index": 2,
+          "file": "train-0002.bin",
+          "tokens": 29,
+          "bytes": 58,
+          "sha256": "fa8c57ccd876c9b1cde3ed6863ea9f6ae2bee78899f68728fa6bbddfca0d03cc"
+        },
+        {
+          "index": 3,
+          "file": "train-0003.bin",
+          "tokens": 40,
+          "bytes": 80,
+          "sha256": "375a0b8e8c62b3425c112438966830e5861018296000f747235e41001901e105"
+        },
+        {
+          "index": 4,
+          "file": "train-0004.bin",
+          "tokens": 34,
+          "bytes": 68,
+          "sha256": "0fe20badb18aa7fbb7acf81984a3f84a03232f08e015e71704422d25230e11cb"
+        },
+        {
+          "index": 5,
+          "file": "train-0005.bin",
+          "tokens": 36,
+          "bytes": 72,
+          "sha256": "b1e7413a7e0052451304a90dea12ae16825da0b0b4e792f5f7a01b66d95d83a0"
+        },
+        {
+          "index": 6,
+          "file": "train-0006.bin",
+          "tokens": 39,
+          "bytes": 78,
+          "sha256": "8f24f01bcda00eaf3683b0b5bb8173954490cd699e5ce047c478c006ef635a46"
+        },
+        {
+          "index": 7,
+          "file": "train-0007.bin",
+          "tokens": 45,
+          "bytes": 90,
+          "sha256": "b4eb5b64fa6bed8ca2166b392a4a096eacfc608b6fdf1205878ef85a96da3f22"
+        },
+        {
+          "index": 8,
+          "file": "train-0008.bin",
+          "tokens": 40,
+          "bytes": 80,
+          "sha256": "d4df6b94b89803fafcd43f9a3c5efa9be52c1674d3dda263fceac8b7d79db53e"
+        },
+        {
+          "index": 9,
+          "file": "train-0009.bin",
+          "tokens": 49,
+          "bytes": 98,
+          "sha256": "6e6af9288999f56176b3732fe81c46023dabe6c802744339863c21977c82bc51"
+        },
+        {
+          "index": 10,
+          "file": "train-0010.bin",
+          "tokens": 40,
+          "bytes": 80,
+          "sha256": "a499d6731227d8f24370394752d665c731530594c43ca9d47f2048e0765d3619"
+        },
+        {
+          "index": 11,
+          "file": "train-0011.bin",
+          "tokens": 29,
+          "bytes": 58,
+          "sha256": "d5844f6a4c4831d3ecad6b83437fe581e580a7e91d1922712fc2eb92c5389596"
+        },
+        {
+          "index": 12,
+          "file": "train-0012.bin",
+          "tokens": 45,
+          "bytes": 90,
+          "sha256": "62d3af7bdf3250391077506fba0b79a9292c7462ce448fa5defc061bfab8e60d"
+        },
+        {
+          "index": 13,
+          "file": "train-0013.bin",
+          "tokens": 44,
+          "bytes": 88,
+          "sha256": "985dddb957b81098ad2b051b73ddf7f1980c7027a85066dfb0d75e1b18c82625"
+        },
+        {
+          "index": 14,
+          "file": "train-0014.bin",
+          "tokens": 48,
+          "bytes": 96,
+          "sha256": "174e002cd7ed2270c97f18b5aeef0fa7f0d0cf4f0b1c8fff55b60fbcfb8ae951"
+        }
+      ]
+    },
+    "validation": {
+      "source": {
+        "path": "tests/fixtures/tokenizer_mini/validation.jsonl",
+        "bytes": 302,
+        "sha256": "ad7549088962dba4eb083f472838f630cef699bd05d5ebb326353e2e584b374f",
+        "records": 4
+      },
+      "token_count": 184,
+      "unknown_token_count": 0,
+      "shard_count": 4,
+      "shards": [
+        {
+          "index": 0,
+          "file": "validation-0000.bin",
+          "tokens": 41,
+          "bytes": 82,
+          "sha256": "6dea906398330197ef75d457e43bdc30a42028118ae43ee02fa6e88cf4c2c702"
+        },
+        {
+          "index": 1,
+          "file": "validation-0001.bin",
+          "tokens": 41,
+          "bytes": 82,
+          "sha256": "e9d66d9f5175469d6febe261e6f1718b22deefca3c9bec0c4e32e24559bd8b11"
+        },
+        {
+          "index": 2,
+          "file": "validation-0002.bin",
+          "tokens": 50,
+          "bytes": 100,
+          "sha256": "d788f74d2b6bcb6499876293c67d29445bbcd7925c0122482a6951c5248e3be7"
+        },
+        {
+          "index": 3,
+          "file": "validation-0003.bin",
+          "tokens": 52,
+          "bytes": 104,
+          "sha256": "190201559ce4c8ad73c45f4db5dda99f4deaf612d09bc76dd2c693b20ac1cdca"
+        }
+      ]
+    }
+  }
+}
