@@ -5981,6 +5981,18 @@ dependencies = [
 ]
 
 [[package]]
+name = "tiny-data"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "oxygpt-dataset",
+ "oxygpt-shards",
+ "serde_json",
+ "tempfile",
+]
+
+[[package]]
 name = "tiny-keccak"
 version = "2.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"

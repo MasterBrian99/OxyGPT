@@ -1,0 +1,16 @@
+[package]
+name = "tiny-data"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+oxygpt-dataset = { path = "../../crates/dataset" }
+oxygpt-shards = { path = "../../crates/shards" }
+serde_json = "1"
+
+[dev-dependencies]
+serde_json = "1"
+tempfile = "3"

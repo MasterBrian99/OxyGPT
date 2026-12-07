@@ -4,6 +4,7 @@ members = [
     "crates/dataset",
     "crates/tokenizer",
     "crates/shards",
+    "apps/tiny-data",
     "apps/tiny-tokenize",
 ]
 resolver = "3"
