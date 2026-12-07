@@ -4523,6 +4523,19 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "c1b04fb49957986fdce4d6ee7a65027d55d4b6d2265e5848bbb507b58ccfdb6f"
 
 [[package]]
+name = "oxygpt-bigram"
+version = "0.1.0"
+dependencies = [
+ "hex",
+ "oxygpt-shards",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+ "thiserror 2.0.21",
+]
+
+[[package]]
 name = "oxygpt-core"
 version = "0.1.0"
 dependencies = [

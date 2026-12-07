@@ -4,6 +4,7 @@ members = [
     "crates/dataset",
     "crates/tokenizer",
     "crates/shards",
+    "crates/bigram",
     "apps/tiny-data",
     "apps/tiny-tokenize",
 ]
