@@ -4557,6 +4557,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "oxygpt-model"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "safetensors 0.8.0",
+ "serde",
+ "serde_json",
+]
+
+[[package]]
 name = "oxygpt-shards"
 version = "0.1.0"
 dependencies = [
