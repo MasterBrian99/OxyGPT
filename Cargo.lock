@@ -5994,6 +5994,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "tiny-bigram"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "clap",
+ "oxygpt-bigram",
+ "oxygpt-shards",
+ "oxygpt-tokenizer",
+ "serde_json",
+ "tempfile",
+]
+
+[[package]]
 name = "tiny-data"
 version = "0.1.0"
 dependencies = [

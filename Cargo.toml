@@ -6,6 +6,7 @@ members = [
     "crates/shards",
     "crates/bigram",
     "apps/tiny-data",
+    "apps/tiny-bigram",
     "apps/tiny-tokenize",
 ]
 resolver = "3"
