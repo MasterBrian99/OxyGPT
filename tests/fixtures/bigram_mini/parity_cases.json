@@ -1,0 +1,167 @@
+{
+  "format_version": 1,
+  "tool": "orvaxis-bigram-parity-v1",
+  "vocab_size": 4,
+  "learning_rate": 0.5,
+  "weights": [
+    [
+      0.0,
+      0.5,
+      0.25,
+      -0.5
+    ],
+    [
+      1.0,
+      0.0,
+      -0.25,
+      0.5
+    ],
+    [
+      -0.5,
+      0.25,
+      0.0,
+      1.0
+    ],
+    [
+      0.25,
+      -0.25,
+      0.5,
+      0.0
+    ]
+  ],
+  "inputs": [
+    0,
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    1,
+    1,
+    2,
+    0
+  ],
+  "targets": [
+    1,
+    2,
+    3,
+    0,
+    1,
+    2,
+    3,
+    0,
+    0,
+    2,
+    3,
+    1
+  ],
+  "expected_loss": 1.2353704290676022,
+  "expected_nll_sum": 14.824445148811227,
+  "expected_pair_count": 12,
+  "expected_step_loss": 1.2353704290676022,
+  "expected_updated_weights": [
+    [
+      -0.027537422254681587,
+      0.5795984864234924,
+      0.2146412432193756,
+      -0.5167022943496704
+    ],
+    [
+      0.9679502248764038,
+      -0.027118774130940437,
+      -0.1461201161146164,
+      0.45528870820999146
+    ],
+    [
+      -0.5135173201560974,
+      0.22138388454914093,
+      -0.02228625677525997,
+      1.0644196271896362
+    ],
+    [
+      0.3106227219104767,
+      -0.26377469301223755,
+      0.4708389937877655,
+      -0.01768704131245613
+    ]
+  ],
+  "generation": {
+    "start_token": 0,
+    "greedy": {
+      "max_new_tokens": 8,
+      "temperature": 1.0,
+      "tokens": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        0,
+        1,
+        0
+      ]
+    },
+    "sampled": {
+      "max_new_tokens": 8,
+      "seed": 42,
+      "temperature": 1.0,
+      "tokens": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        3,
+        0,
+        2
+      ]
+    },
+    "sampled_eos": {
+      "max_new_tokens": 8,
+      "seed": 42,
+      "temperature": 1.0,
+      "eos_token": 3,
+      "tokens": [
+        2,
+        1,
+        0,
+        1,
+        0,
+        3
+      ]
+    },
+    "sampled_temperature": {
+      "start_token": 2,
+      "max_new_tokens": 6,
+      "seed": 7,
+      "temperature": 0.5,
+      "tokens": [
+        3,
+        0,
+        2,
+        3,
+        2,
+        2
+      ]
+    }
+  },
+  "checkpoint": {
+    "bytes": 221,
+    "sha256": "ef344ff6026536447f7955d0046fee452fc5dcca7a0af20b1289998e3b1687dd",
+    "payload_sha256": "2427da5df714d2359f4f6494a84845dca55a7239518f91359e67554b24f21ad2",
+    "header_bytes": 113,
+    "weights_sha256": "6ce62a382d2945ad2b3d6ec14c2fd736c9515bc01c2fd6929ec88497cc3df4ac",
+    "format_version": 1,
+    "architecture": "bigram",
+    "vocab_size": 4,
+    "dtype": "float32",
+    "byte_order": "little",
+    "shape": [
+      4,
+      4
+    ],
+    "parameter_count": 16
+  }
+}
