@@ -6,6 +6,7 @@ members = [
     "crates/shards",
     "crates/bigram",
     "crates/model",
+    "crates/inference",
     "apps/tiny-data",
     "apps/tiny-bigram",
     "apps/tiny-tokenize",
