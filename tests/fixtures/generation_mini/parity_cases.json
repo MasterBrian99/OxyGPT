@@ -1,0 +1,182 @@
+{
+  "format_version": 1,
+  "fixture": "generation_mini",
+  "context": 16,
+  "vocab_size": 320,
+  "model_sha256": "0c6071d97bf3a6ff812a190e50bee372ffcff4016eb14399e9c911bb6fdbf866",
+  "tokenizer_sha256": "09823510c55f1f9740d9ff5683a7ce07d56eec771a966e2b1e99c6cea9c46fc3",
+  "eos_token_id": 3,
+  "cases": [
+    {
+      "name": "greedy_max_tokens",
+      "prompt_text": "Once",
+      "prompt_token_ids": [
+        304,
+        307
+      ],
+      "max_new_tokens": 6,
+      "seed": null,
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": null,
+      "eos_token": 3,
+      "stop_reason": "max_new_tokens",
+      "generated_token_ids": [
+        52,
+        52,
+        311,
+        311,
+        311,
+        311
+      ],
+      "generated_text": "QQondondondond"
+    },
+    {
+      "name": "greedy_eos",
+      "prompt_text": "Once",
+      "prompt_token_ids": [
+        304,
+        307
+      ],
+      "max_new_tokens": 4,
+      "seed": null,
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": null,
+      "eos_token": 52,
+      "stop_reason": "eos",
+      "generated_token_ids": [
+        52
+      ],
+      "generated_text": "Q"
+    },
+    {
+      "name": "greedy_context_limit",
+      "prompt_text": "Once upon a time",
+      "prompt_token_ids": [
+        304,
+        307,
+        224,
+        88,
+        83,
+        297,
+        262,
+        260,
+        76,
+        289
+      ],
+      "max_new_tokens": 32,
+      "seed": null,
+      "temperature": 1.0,
+      "top_k": null,
+      "top_p": null,
+      "eos_token": null,
+      "stop_reason": "context_limit",
+      "generated_token_ids": [
+        186,
+        186,
+        186,
+        186,
+        186,
+        186
+      ],
+      "generated_text": "\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd"
+    },
+    {
+      "name": "sampled_temperature_top_k_top_p",
+      "prompt_text": "Once",
+      "prompt_token_ids": [
+        304,
+        307
+      ],
+      "max_new_tokens": 8,
+      "seed": 42,
+      "temperature": 0.8,
+      "top_k": 16,
+      "top_p": 0.9,
+      "eos_token": 3,
+      "stop_reason": "max_new_tokens",
+      "generated_token_ids": [
+        277,
+        128,
+        124,
+        153,
+        28,
+        278,
+        88,
+        243
+      ],
+      "generated_text": " w\ufffd\ufffd\ufffd9aru\ufffd"
+    },
+    {
+      "name": "sampled_top_p",
+      "prompt_text": "Lily",
+      "prompt_token_ids": [
+        47,
+        76,
+        79,
+        92
+      ],
+      "max_new_tokens": 6,
+      "seed": 7,
+      "temperature": 1.2,
+      "top_k": null,
+      "top_p": 0.8,
+      "eos_token": 3,
+      "stop_reason": "max_new_tokens",
+      "generated_token_ids": [
+        117,
+        6,
+        291,
+        177,
+        137,
+        76
+      ],
+      "generated_text": "\ufffd# to\ufffd\ufffdi"
+    },
+    {
+      "name": "sampled_top_k",
+      "prompt_text": "The little",
+      "prompt_token_ids": [
+        55,
+        261,
+        300
+      ],
+      "max_new_tokens": 6,
+      "seed": 123,
+      "temperature": 0.5,
+      "top_k": 4,
+      "top_p": null,
+      "eos_token": 3,
+      "stop_reason": "max_new_tokens",
+      "generated_token_ids": [
+        164,
+        233,
+        304,
+        304,
+        304,
+        153
+      ],
+      "generated_text": "\ufffdOnOnOn\ufffd"
+    },
+    {
+      "name": "sampled_eos",
+      "prompt_text": "Once",
+      "prompt_token_ids": [
+        304,
+        307
+      ],
+      "max_new_tokens": 5,
+      "seed": 42,
+      "temperature": 0.8,
+      "top_k": 16,
+      "top_p": 0.9,
+      "eos_token": 277,
+      "stop_reason": "eos",
+      "generated_token_ids": [
+        277
+      ],
+      "generated_text": " w"
+    }
+  ]
+}

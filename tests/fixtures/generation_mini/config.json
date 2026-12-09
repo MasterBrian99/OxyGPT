@@ -1,0 +1,8 @@
+{
+  "vocab_size": 320,
+  "context": 16,
+  "width": 16,
+  "layers": 1,
+  "heads": 2,
+  "ffn": 32
+}
