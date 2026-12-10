@@ -1,0 +1,15 @@
+[package]
+name = "tiny-generate"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+gpu = ["burn/wgpu"]
+
+[dependencies]
+anyhow = "1"
+burn = { version = "=0.22.1", default-features = false, features = ["std", "flex"] }
+clap = { version = "4", features = ["derive"] }
+oxygpt-inference = { path = "../../crates/inference" }
+serde_json = "1"

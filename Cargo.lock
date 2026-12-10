@@ -6045,6 +6045,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "tiny-generate"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "clap",
+ "oxygpt-inference",
+ "serde_json",
+]
+
+[[package]]
 name = "tiny-keccak"
 version = "2.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
