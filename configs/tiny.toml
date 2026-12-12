@@ -1,0 +1,20 @@
+batch_size = 32
+accumulation = 4
+seed = 42
+eval_windows = 16
+
+[model]
+vocab_size = 4096
+context = 256
+width = 256
+layers = 6
+heads = 4
+ffn = 1024
+
+[training]
+steps = 3052
+warmup = 250
+learning_rate = 0.0003
+min_lr = 0.00003
+weight_decay = 0.1
+clip = 1.0
