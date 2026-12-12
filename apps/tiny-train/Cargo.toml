@@ -1,0 +1,17 @@
+[package]
+name = "tiny-train"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[features]
+gpu = ["burn/wgpu"]
+
+[dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+burn = { version = "=0.22.1", default-features = false, features = ["std", "flex"] }
+oxygpt-shards = { path = "../../crates/shards" }
+oxygpt-training = { path = "../../crates/training" }
+toml = "1"
+oxygpt-tokenizer = { path = "../../crates/tokenizer" }

@@ -6094,6 +6094,19 @@ dependencies = [
 ]
 
 [[package]]
+name = "tiny-train"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "clap",
+ "oxygpt-shards",
+ "oxygpt-tokenizer",
+ "oxygpt-training",
+ "toml",
+]
+
+[[package]]
 name = "tinystr"
 version = "0.8.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
