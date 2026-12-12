@@ -4610,6 +4610,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "oxygpt-training"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "hex",
+ "oxygpt-inference",
+ "oxygpt-model",
+ "oxygpt-shards",
+ "oxygpt-tokenizer",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+]
+
+[[package]]
 name = "pack1"
 version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
