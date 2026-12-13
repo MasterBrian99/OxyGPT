@@ -8,6 +8,7 @@ members = [
     "crates/model",
     "crates/inference",
     "crates/training",
+    "crates/evaluation",
     "apps/tiny-train",
     "apps/tiny-data",
     "apps/tiny-bigram",

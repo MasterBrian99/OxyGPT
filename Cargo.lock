@@ -4557,6 +4557,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "oxygpt-evaluation"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "hex",
+ "oxygpt-inference",
+ "oxygpt-model",
+ "oxygpt-shards",
+ "oxygpt-tokenizer",
+ "serde",
+ "serde_json",
+ "sha2",
+ "tempfile",
+]
+
+[[package]]
 name = "oxygpt-inference"
 version = "0.1.0"
 dependencies = [

@@ -1,0 +1,20 @@
+[package]
+name = "oxygpt-evaluation"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+anyhow = "1"
+burn = { version = "=0.22.1", default-features = false, features = ["std", "flex"] }
+hex = "0.4"
+oxygpt-inference = { path = "../inference" }
+oxygpt-model = { path = "../model" }
+oxygpt-shards = { path = "../shards" }
+oxygpt-tokenizer = { path = "../tokenizer" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[dev-dependencies]
+tempfile = "3"
