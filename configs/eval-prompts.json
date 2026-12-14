@@ -1,0 +1,22 @@
+{
+  "format_version": 1,
+  "suite": "phase12-fixed-prompts-v1",
+  "prompts": [
+    {
+      "id": "dog_max",
+      "text": "Once upon a time, there was a little dog named Max."
+    },
+    {
+      "id": "strange_box",
+      "text": "Lily found a strange box under her bed."
+    },
+    {
+      "id": "help_friend",
+      "text": "Ben wanted to help his friend, but he was scared."
+    },
+    {
+      "id": "bird_fly",
+      "text": "One day, a little bird decided to fly away."
+    }
+  ]
+}

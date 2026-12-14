@@ -1,0 +1,23 @@
+{
+  "format_version": 1,
+  "subjective": true,
+  "assessor": "fixture assessor",
+  "method": "synthetic partial assessment fixture",
+  "assessed_at": "2026-12-23",
+  "assessments": [
+    {
+      "prompt_id": "once",
+      "notes": "Only two dimensions were recorded in this fixture.",
+      "dimensions": {
+        "repetition": {
+          "rating": 2,
+          "notes": "Fixture output repeats a token."
+        },
+        "grammar": {
+          "rating": 1,
+          "notes": "Fixture output is not a sentence."
+        }
+      }
+    }
+  ]
+}

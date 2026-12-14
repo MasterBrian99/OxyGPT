@@ -1,0 +1,48 @@
+{
+  "format_version": 1,
+  "fixture": "evaluation_mini",
+  "description": "Shared Rust/Python held-out evaluation parity case on the synthetic generation bundle and shards fixture.",
+  "bundle": "tests/fixtures/generation_mini",
+  "shards": "tests/fixtures/shards_mini",
+  "settings": {
+    "context_length": 8,
+    "windows": 6,
+    "batch_size": 2
+  },
+  "windows": [
+    {
+      "shard": 0,
+      "start": 0
+    },
+    {
+      "shard": 0,
+      "start": 8
+    },
+    {
+      "shard": 0,
+      "start": 16
+    },
+    {
+      "shard": 0,
+      "start": 24
+    },
+    {
+      "shard": 0,
+      "start": 32
+    },
+    {
+      "shard": 1,
+      "start": 0
+    }
+  ],
+  "metrics": {
+    "windows": 6,
+    "valid_tokens": 48,
+    "text_bytes": 65,
+    "nll_nats": 277.3115580822838,
+    "nll_bits": 400.0760096265026,
+    "loss": 5.7773241267142454,
+    "perplexity": 322.89400992152144,
+    "bits_per_byte": 6.155015532715424
+  }
+}

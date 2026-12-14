@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "subjective": true,
+  "assessor": "fixture assessor",
+  "method": "synthetic full assessment fixture",
+  "assessed_at": "2026-12-23",
+  "assessments": [
+    {
+      "prompt_id": "once",
+      "notes": "Complete synthetic fixture assessment.",
+      "dimensions": {
+        "repetition": {
+          "rating": 2,
+          "notes": "Fixture output repeats a token."
+        },
+        "grammar": {
+          "rating": 1,
+          "notes": "Fixture output is not a sentence."
+        },
+        "character_consistency": {
+          "rating": 1,
+          "notes": "No coherent character appears in the fixture."
+        },
+        "creativity": {
+          "rating": 1,
+          "notes": "Fixture output is unplanned random bytes."
+        },
+        "appropriate_endings": {
+          "rating": 1,
+          "notes": "Fixture output does not reach a story ending."
+        }
+      }
+    },
+    {
+      "prompt_id": "time",
+      "notes": "Complete synthetic fixture assessment.",
+      "dimensions": {
+        "repetition": {
+          "rating": 3,
+          "notes": "Fixture output contains partial repetition."
+        },
+        "grammar": {
+          "rating": 2,
+          "notes": "Fixture output is fragmentary."
+        },
+        "character_consistency": {
+          "rating": 1,
+          "notes": "No consistent character in fixture output."
+        },
+        "creativity": {
+          "rating": 1,
+          "notes": "Fixture output is not a creative story."
+        },
+        "appropriate_endings": {
+          "rating": 1,
+          "notes": "Fixture output ends by token/context limit."
+        }
+      }
+    }
+  ]
+}

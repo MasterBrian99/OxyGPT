@@ -1,0 +1,14 @@
+{
+  "format_version": 1,
+  "suite": "evaluation-mini-prompts-v1",
+  "prompts": [
+    {
+      "id": "once",
+      "text": "Once"
+    },
+    {
+      "id": "time",
+      "text": "Once upon a time"
+    }
+  ]
+}
