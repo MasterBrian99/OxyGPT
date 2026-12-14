@@ -6079,6 +6079,23 @@ dependencies = [
 ]
 
 [[package]]
+name = "tiny-eval"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "clap",
+ "oxygpt-evaluation",
+ "oxygpt-inference",
+ "oxygpt-shards",
+ "oxygpt-training",
+ "serde",
+ "serde_json",
+ "tempfile",
+ "toml",
+]
+
+[[package]]
 name = "tiny-generate"
 version = "0.1.0"
 dependencies = [
