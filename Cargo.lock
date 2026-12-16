@@ -4760,6 +4760,15 @@ dependencies = [
 ]
 
 [[package]]
+name = "oxygpt-tensor"
+version = "0.1.0"
+dependencies = [
+ "anyhow",
+ "burn",
+ "serde_json",
+]
+
+[[package]]
 name = "oxygpt-tokenizer"
 version = "0.1.0"
 dependencies = [
