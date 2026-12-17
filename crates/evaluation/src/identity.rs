@@ -129,9 +129,8 @@ impl DatasetIdentity {
         manifest: &ShardManifest,
         split: oxygpt_shards::Split,
     ) -> Result<Self> {
-        let manifest_file_sha256 =
-            sha256_file(&directory.join(oxygpt_shards::SHARD_MANIFEST_FILE))
-                .with_context(|| format!("hashing {}/manifest.json", directory.display()))?;
+        let manifest_file_sha256 = sha256_file(&directory.join(oxygpt_shards::SHARD_MANIFEST_FILE))
+            .with_context(|| format!("hashing {}/manifest.json", directory.display()))?;
         let manifest_semantic_sha256 =
             sha256_hex(&serde_json::to_vec(manifest).context("serializing shard manifest")?);
         let split_manifest = match split {

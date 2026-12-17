@@ -7,9 +7,7 @@ use std::time::Instant;
 use anyhow::{Context, Result, ensure};
 use burn::tensor::Device;
 use clap::{Parser, ValueEnum};
-use oxygpt_inference::{
-    DEFAULT_MAX_NEW_TOKENS, GenerateOptions, generate_with_cache, load_bundle,
-};
+use oxygpt_inference::{DEFAULT_MAX_NEW_TOKENS, GenerateOptions, generate_with_cache, load_bundle};
 
 #[derive(Debug, Clone, Copy, ValueEnum)]
 enum Backend {
