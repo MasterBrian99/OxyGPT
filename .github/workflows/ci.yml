@@ -1,0 +1,21 @@
+name: CPU checks
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.14.0"
+      - run: cargo fmt --all -- --check
+      - run: cargo clippy --locked --workspace --all-targets -- -D warnings
+      - run: cargo test --locked --workspace
+      - run: uv sync --locked
+      - run: uv run --locked ruff format --check python
+      - run: uv run --locked ruff check python
+      - run: uv run --locked pytest
