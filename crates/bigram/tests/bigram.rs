@@ -117,7 +117,7 @@ fn max_abs_diff(left: &[f32], right: &[f32]) -> f32 {
 fn build_checkpoint_bytes(header: &Value, weights: &[f32]) -> Vec<u8> {
     let header_bytes = serde_json::to_vec(header).expect("serialize header");
     let mut payload = Vec::new();
-    payload.extend_from_slice(b"ORVXBG01");
+    payload.extend_from_slice(b"OXYGBG01");
     payload.extend_from_slice(&(header_bytes.len() as u32).to_le_bytes());
     payload.extend_from_slice(&header_bytes);
     for &weight in weights {

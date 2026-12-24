@@ -1,7 +1,7 @@
 {
   "format_version": 1,
   "fixture": "tests/fixtures/shards_mini",
-  "tool": "orvaxis-shards-parity-v1",
+  "tool": "oxygpt-shards-parity-v1",
   "tokenizer": {
     "path": "tests/fixtures/tokenizer_mini/tokenizer.json",
     "bytes": 9288,

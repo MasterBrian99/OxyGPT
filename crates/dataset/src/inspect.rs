@@ -375,7 +375,7 @@ pub fn inspect_source(source: &Path) -> Result<InspectionReport, DatasetError> {
 
     Ok(InspectionReport {
         format_version: REPORT_FORMAT_VERSION,
-        tool: "orvaxis-tiny-data",
+        tool: "oxygpt-tiny-data",
         source: SourceReport {
             requested_path: layout.requested_path.to_string_lossy().to_string(),
             data_path: layout.data_path.to_string_lossy().to_string(),

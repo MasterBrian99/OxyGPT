@@ -102,7 +102,7 @@ class GPT(nn.Module):
             self.state_dict(),
             path,
             metadata={
-                "format": "orvaxis-gpt-v1",
+                "format": "oxygpt-gpt-v1",
                 "config": json.dumps(asdict(self.cfg)),
             },
         )
@@ -111,7 +111,7 @@ class GPT(nn.Module):
     def load(cls, path: Path) -> "GPT":
         with safe_open(path, framework="pt", device="cpu") as file:
             metadata = file.metadata() or {}
-            if metadata.get("format") != "orvaxis-gpt-v1":
+            if metadata.get("format") != "oxygpt-gpt-v1":
                 raise ValueError("unsupported GPT format")
             model = cls(Config(**json.loads(metadata["config"])))
             names = file.keys()

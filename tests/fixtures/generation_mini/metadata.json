@@ -1,10 +1,10 @@
 {
   "version": 1,
   "step": 0,
-  "architecture": "orvaxis-gpt-v1",
+  "architecture": "oxygpt-gpt-v1",
   "parameters": 7632,
   "dtype": "F32",
-  "dataset_manifest_sha256": "fa926abdabbe66ab09098742c584aced8159ab76bf3d1e6e82b5a619f7cbfb23",
+  "dataset_manifest_sha256": "43565146513dc83f187eb90125d85b2cf7fe2fac0187c4bb1129295235826aff",
   "training_tokens": 0,
   "git_revision": "fixture",
   "burn": "0.22.1",

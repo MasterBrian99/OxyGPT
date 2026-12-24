@@ -23,7 +23,7 @@ use crate::stream::{HashingReader, HashingWriter, RecordOutcome, story_digest, s
 pub const NORMALIZE_REPORT_FORMAT_VERSION: u32 = 1;
 
 /// Domain separation prefix for deterministic split hashing.
-pub const SPLIT_DOMAIN: &[u8] = b"orvaxis-tinystories-split-v1\0";
+pub const SPLIT_DOMAIN: &[u8] = b"oxygpt-tinystories-split-v1\0";
 
 const EXCLUSION_EXAMPLE_LIMIT: usize = 20;
 
@@ -393,7 +393,7 @@ fn normalize_inner(
     let duplicate_report = duplicates.finish(assigned_records);
     let report = NormalizationReport {
         format_version: NORMALIZE_REPORT_FORMAT_VERSION,
-        tool: "orvaxis-tiny-data",
+        tool: "oxygpt-tiny-data",
         operation: "normalize",
         source: SourceReport {
             requested_path: layout.requested_path.to_string_lossy().to_string(),
@@ -407,7 +407,7 @@ fn normalize_inner(
         },
         split: NormalizationSplitReport {
             policy: "deterministic hash-based story-level holdout",
-            hash_rule: "SHA-256(\"orvaxis-tinystories-split-v1\\0\" || seed_le_u64 || story_utf8); interpret the first 8 digest bytes as a little-endian unsigned 64-bit integer u; assign to validation iff (u / 2^64) < validation_fraction",
+            hash_rule: "SHA-256(\"oxygpt-tinystories-split-v1\\0\" || seed_le_u64 || story_utf8); interpret the first 8 digest bytes as a little-endian unsigned 64-bit integer u; assign to validation iff (u / 2^64) < validation_fraction",
             seed: options.seed,
             validation_fraction: options.validation_fraction,
             train_records,

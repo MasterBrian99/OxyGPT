@@ -56,11 +56,11 @@ def main() -> None:
     metadata = {
         "version": 1,
         "step": 0,
-        "architecture": "orvaxis-gpt-v1",
+        "architecture": "oxygpt-gpt-v1",
         "parameters": sum(parameter.numel() for parameter in model.parameters()),
         "dtype": "F32",
         "dataset_manifest_sha256": hashlib.sha256(
-            b"OxyGPTeration-mini-fixture-v1"
+            b"oxygpt-generation-mini-fixture-v1"
         ).hexdigest(),
         "training_tokens": 0,
         "git_revision": "fixture",

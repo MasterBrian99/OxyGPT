@@ -223,7 +223,7 @@ pub fn measure_source(
 
     Ok(MeasurementReport {
         format_version: MEASUREMENT_FORMAT_VERSION,
-        tool: "orvaxis-tiny-tokenize".to_string(),
+        tool: "oxygpt-tiny-tokenize".to_string(),
         operation: "measure".to_string(),
         tokenizer: MeasuredTokenizer {
             path: tokenizer_path.to_string_lossy().to_string(),

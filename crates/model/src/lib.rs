@@ -161,7 +161,7 @@ impl Gpt {
         Self::build(cfg, &Weights::random(device))
     }
 
-    /// Load a complete orvaxis-gpt-v1 Python SafeTensors export from bytes.
+    /// Load a complete oxygpt-gpt-v1 Python SafeTensors export from bytes.
     pub fn load(bytes: &[u8], device: &Device) -> Result<Self> {
         let (cfg, weights) = Weights::open(bytes, device)?;
         Self::build(cfg, &weights)
@@ -313,9 +313,9 @@ impl Config {
     /// SafeTensors format identifier stored in both model and bundle metadata.
     pub fn format(self) -> &'static str {
         if self.kv_heads.is_some() {
-            "orvaxis-llama-v1"
+            "oxygpt-llama-v1"
         } else {
-            "orvaxis-gpt-v1"
+            "oxygpt-gpt-v1"
         }
     }
 }

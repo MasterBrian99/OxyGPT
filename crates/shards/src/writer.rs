@@ -179,7 +179,7 @@ pub fn write_shards(
 
     let manifest = ShardManifest {
         format_version: SHARD_MANIFEST_FORMAT_VERSION,
-        tool: "orvaxis-tiny-data".to_string(),
+        tool: "oxygpt-tiny-data".to_string(),
         operation: "shard".to_string(),
         tokenizer: TokenizerIdentity {
             path: tokenizer_path.to_string_lossy().to_string(),

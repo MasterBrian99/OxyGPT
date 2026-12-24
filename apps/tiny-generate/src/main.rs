@@ -153,7 +153,7 @@ fn run(args: Args) -> Result<()> {
             };
             let report = serde_json::json!({
                 "format_version": 1,
-                "tool": "orvaxis-tiny-generate",
+                "tool": "oxygpt-tiny-generate",
                 "operation": "generate", "kv_cache":!args.no_cache,
                 "bundle": {
                     "path": args.bundle.to_string_lossy(),

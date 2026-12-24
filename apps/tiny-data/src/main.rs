@@ -191,7 +191,7 @@ fn main() -> Result<()> {
             let manifest = verify_processed_directory(&processed, true)?;
             let report = serde_json::json!({
                 "format_version": 1,
-                "tool": "orvaxis-tiny-data",
+                "tool": "oxygpt-tiny-data",
                 "operation": "verify",
                 "processed": processed.to_string_lossy(),
                 "checksums_verified": true,
@@ -245,7 +245,7 @@ fn main() -> Result<()> {
                 as u64;
             let report = serde_json::json!({
                 "format_version": 1,
-                "tool": "orvaxis-tiny-data",
+                "tool": "oxygpt-tiny-data",
                 "operation": "bench-load",
                 "processed": processed.to_string_lossy(),
                 "split": split.as_str(),

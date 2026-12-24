@@ -13,7 +13,7 @@ use crate::metrics::{LossMetrics, cross_entropy_sum};
 /// Version of the held-out evaluation report schema.
 pub const HELDOUT_REPORT_FORMAT_VERSION: u32 = 1;
 /// Tool identifier recorded in reports.
-pub const EVALUATION_TOOL: &str = "orvaxis-tiny-eval";
+pub const EVALUATION_TOOL: &str = "oxygpt-tiny-eval";
 
 /// One fixed held-out window selected from a shard.
 #[derive(Clone, Debug, PartialEq, Eq, Serialize, Deserialize)]

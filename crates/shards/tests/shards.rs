@@ -166,7 +166,7 @@ fn fixture_opens_and_matches_manifest_and_raw_endianness() {
     let set = ShardSet::open(&fixture).expect("open fixture");
     let manifest = set.manifest();
     assert_eq!(manifest.format_version, 1);
-    assert_eq!(manifest.tool, "orvaxis-tiny-data");
+    assert_eq!(manifest.tool, "oxygpt-tiny-data");
     assert_eq!(manifest.operation, "shard");
     assert_eq!(manifest.tokenizer.bytes, 9_288);
     assert_eq!(

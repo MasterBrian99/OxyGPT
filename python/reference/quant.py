@@ -9,7 +9,7 @@ from safetensors import safe_open
 from .gpt import GPT, Config
 from .llama import Llama, LlamaConfig
 
-SCHEME = "orvaxis-i8-row-v1"
+SCHEME = "oxygpt-i8-row-v1"
 
 
 def quantize(x: torch.Tensor) -> tuple[torch.Tensor, torch.Tensor]:

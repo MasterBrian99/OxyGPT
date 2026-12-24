@@ -1034,9 +1034,9 @@ mod tests {
 
     #[test]
     fn rejects_unknown_reports() {
-        let value = serde_json::json!({"format_version": 1, "tool": "orvaxis-tiny-eval", "operation": "bogus"});
+        let value = serde_json::json!({"format_version": 1, "tool": "oxygpt-tiny-eval", "operation": "bogus"});
         assert!(parse_report(value).is_err());
-        let value = serde_json::json!({"format_version": 2, "tool": "orvaxis-tiny-eval", "operation": "heldout_evaluation"});
+        let value = serde_json::json!({"format_version": 2, "tool": "oxygpt-tiny-eval", "operation": "heldout_evaluation"});
         assert!(parse_report(value).is_err());
     }
 }

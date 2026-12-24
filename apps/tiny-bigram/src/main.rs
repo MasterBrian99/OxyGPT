@@ -187,7 +187,7 @@ fn run_train(args: TrainArgs) -> Result<()> {
     });
     let output = serde_json::json!({
         "format_version": 1,
-        "tool": "orvaxis-tiny-bigram",
+        "tool": "oxygpt-tiny-bigram",
         "operation": "train",
         "processed": args.processed.to_string_lossy(),
         "split": split.as_str(),
@@ -285,7 +285,7 @@ fn run_generate(args: GenerateArgs) -> Result<()> {
     };
     let output = serde_json::json!({
         "format_version": 1,
-        "tool": "orvaxis-tiny-bigram",
+        "tool": "oxygpt-tiny-bigram",
         "operation": "generate",
         "checkpoint": checkpoint_info,
         "mode": if options.seed.is_some() { "sampled" } else { "greedy" },
@@ -305,7 +305,7 @@ fn run_inspect(args: InspectArgs) -> Result<()> {
     let (_model, info) = load_checkpoint_with_info(&args.checkpoint)?;
     let output = serde_json::json!({
         "format_version": 1,
-        "tool": "orvaxis-tiny-bigram",
+        "tool": "oxygpt-tiny-bigram",
         "operation": "inspect",
         "checksum_verified": true,
         "weights_finite": true,

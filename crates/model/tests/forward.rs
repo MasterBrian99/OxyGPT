@@ -135,10 +135,10 @@ fn tiny_count_matches_config() {
 fn rejects_incompatible_or_corrupt_weights() {
     let mut bytes = FILE.to_vec();
     let offset = bytes
-        .windows(14)
-        .position(|s| s == b"orvaxis-gpt-v1")
+        .windows(13)
+        .position(|s| s == b"oxygpt-gpt-v1")
         .unwrap();
-    bytes[offset + 13] = b'2';
+    bytes[offset + 12] = b'2';
     assert!(Gpt::load(&bytes, &Device::flex()).is_err());
     assert!(Gpt::load(&FILE[..FILE.len() - 1], &Device::flex()).is_err());
     let mut bytes = FILE.to_vec();

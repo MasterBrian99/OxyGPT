@@ -66,7 +66,7 @@ fn heldout_cli_matches_fixture_repeats_and_protects_output() {
     let first = run_json(&args);
     let second = run_json(&args);
     assert_eq!(first["format_version"], 1);
-    assert_eq!(first["tool"], "orvaxis-tiny-eval");
+    assert_eq!(first["tool"], "oxygpt-tiny-eval");
     assert_eq!(first["operation"], "heldout_evaluation");
     assert_eq!(first["bundle"]["parameters"], 7_632);
     assert_eq!(first["bundle"]["model_sha256"].as_str().unwrap().len(), 64);

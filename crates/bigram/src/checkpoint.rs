@@ -3,7 +3,7 @@
 //! Format version 1 file layout:
 //!
 //! ```text
-//! magic "ORVXBG01" (8 bytes)
+//! magic "OXYGBG01" (8 bytes)
 //! header length (little-endian u32, 4 bytes)
 //! compact UTF-8 JSON header
 //! row-major little-endian float32 weights (vocab_size * vocab_size * 4 bytes)
@@ -29,7 +29,7 @@ use crate::error::BigramError;
 use crate::model::{BIGRAM_ARCHITECTURE, BigramModel, MAX_VOCAB_SIZE, validate_vocab_size};
 
 /// 8-byte magic identifying a version-1 bigram checkpoint.
-pub const CHECKPOINT_MAGIC: &[u8; 8] = b"ORVXBG01";
+pub const CHECKPOINT_MAGIC: &[u8; 8] = b"OXYGBG01";
 /// Supported checkpoint format version.
 pub const CHECKPOINT_FORMAT_VERSION: u32 = 1;
 /// Checkpoint weight dtype identifier.

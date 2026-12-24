@@ -179,7 +179,7 @@ def test_python_evaluation_cli_report_is_independent_and_reproducible() -> None:
     report = json.loads(first.stdout)
     repeat = json.loads(second.stdout)
     assert report["format_version"] == 1
-    assert report["tool"] == "orvaxis-python-evaluation-reference"
+    assert report["tool"] == "oxygpt-python-evaluation-reference"
     assert report["operation"] == "heldout_evaluation"
     assert report["bundle"]["parameters"] == 7_632
     assert report["identity_checks"] == {

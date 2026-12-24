@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "tool": "orvaxis-tiny-tokenize",
+  "tool": "oxygpt-tiny-tokenize",
   "operation": "train",
   "tokenizer": {
     "file": "tokenizer.json",

@@ -42,7 +42,7 @@ def read_without_verification(directory: Path) -> ShardDataset:
 def test_fixture_manifest_and_raw_little_endian_layout() -> None:
     manifest = ShardManifest.from_file(FIXTURE_DIR / "manifest.json")
     assert manifest.format_version == 1
-    assert manifest.tool == "orvaxis-tiny-data"
+    assert manifest.tool == "oxygpt-tiny-data"
     assert manifest.operation == "shard"
     assert manifest.tokenizer.bytes == 9288
     assert manifest.tokenizer.sha256 == (

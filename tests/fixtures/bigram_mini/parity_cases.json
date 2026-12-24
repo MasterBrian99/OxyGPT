@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "tool": "orvaxis-bigram-parity-v1",
+  "tool": "oxygpt-bigram-parity-v1",
   "vocab_size": 4,
   "learning_rate": 0.5,
   "weights": [
@@ -149,8 +149,8 @@
   },
   "checkpoint": {
     "bytes": 221,
-    "sha256": "ef344ff6026536447f7955d0046fee452fc5dcca7a0af20b1289998e3b1687dd",
-    "payload_sha256": "2427da5df714d2359f4f6494a84845dca55a7239518f91359e67554b24f21ad2",
+    "sha256": "f16a3d8d6098cead599803bf2d2ec82b20f3fa22b23bbad4cb6d1760e5fc80ac",
+    "payload_sha256": "bf52d73a4ff66332b349a85defbd8583099447de7c7251e51d13d65ac72b772a",
     "header_bytes": 113,
     "weights_sha256": "6ce62a382d2945ad2b3d6ec14c2fd736c9515bc01c2fd6929ec88497cc3df4ac",
     "format_version": 1,

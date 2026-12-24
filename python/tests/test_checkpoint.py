@@ -68,9 +68,7 @@ def test_restart_and_export(tmp_path: Path, llama: bool) -> None:
         model.state_dict(), reference.state_dict(), atol=0, rtol=0
     )
     metadata = json.loads((resumed / "metadata.json").read_text())
-    assert metadata["architecture"] == (
-        "orvaxis-llama-v1" if llama else "orvaxis-gpt-v1"
-    )
+    assert metadata["architecture"] == ("oxygpt-llama-v1" if llama else "oxygpt-gpt-v1")
     assert metadata["version"] == 1 and metadata["step"] == 6
     assert metadata["training_tokens"] == 384
     bundled = resumed / "tokenizer.json"

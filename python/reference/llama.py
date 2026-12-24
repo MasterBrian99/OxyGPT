@@ -1,4 +1,4 @@
-"""Independent CPU FP32 reference for the orvaxis-llama-v1 decoder."""
+"""Independent CPU FP32 reference for the oxygpt-llama-v1 decoder."""
 
 import json
 from dataclasses import asdict, dataclass
@@ -103,7 +103,7 @@ class Llama(nn.Module):
 
     def export(self, path: Path) -> None:
         metadata = {
-            "format": "orvaxis-llama-v1",
+            "format": "oxygpt-llama-v1",
             "config": json.dumps(asdict(self.cfg)),
         }
         save_file(self.state_dict(), path, metadata=metadata)
@@ -112,7 +112,7 @@ class Llama(nn.Module):
     def load(cls, path: Path) -> "Llama":
         with safe_open(path, framework="pt", device="cpu") as file:
             meta = file.metadata() or {}
-            if meta.get("format") != "orvaxis-llama-v1":
+            if meta.get("format") != "oxygpt-llama-v1":
                 raise ValueError("unsupported Llama format")
             cfg = LlamaConfig(**json.loads(meta["config"]))
             names = file.keys()

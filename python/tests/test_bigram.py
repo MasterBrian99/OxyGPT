@@ -37,7 +37,7 @@ def load_json(path: Path) -> Any:
 
 def build_checkpoint(header: dict[str, Any], weights: list[float]) -> bytes:
     header_bytes = json.dumps(header, separators=(",", ":")).encode("utf-8")
-    payload = b"ORVXBG01" + struct.pack("<I", len(header_bytes)) + header_bytes
+    payload = b"OXYGBG01" + struct.pack("<I", len(header_bytes)) + header_bytes
     payload += struct.pack(f"<{len(weights)}f", *weights)
     return payload + hashlib.sha256(payload).digest()
 

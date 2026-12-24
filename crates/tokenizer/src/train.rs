@@ -360,7 +360,7 @@ fn write_and_verify_artifacts(
 
     let metadata = TokenizerMetadata {
         format_version: TOKENIZER_METADATA_FORMAT_VERSION,
-        tool: "orvaxis-tiny-tokenize".to_string(),
+        tool: "oxygpt-tiny-tokenize".to_string(),
         operation: "train".to_string(),
         tokenizer: TokenizerArtifactMetadata {
             file: "tokenizer.json".to_string(),

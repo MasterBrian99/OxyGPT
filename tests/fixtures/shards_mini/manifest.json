@@ -1,6 +1,6 @@
 {
   "format_version": 1,
-  "tool": "orvaxis-tiny-data",
+  "tool": "oxygpt-tiny-data",
   "operation": "shard",
   "tokenizer": {
     "path": "tests/fixtures/tokenizer_mini/tokenizer.json",

@@ -9,7 +9,7 @@ use safetensors::{
 use std::collections::{BTreeMap, HashMap};
 
 /// Single header key binds the layout, orientation and scale policy to v1.
-pub const SCHEME: &str = "orvaxis-i8-row-v1";
+pub const SCHEME: &str = "oxygpt-i8-row-v1";
 
 fn channel(row: &[f32]) -> Result<(Vec<u8>, f32)> {
     ensure!(

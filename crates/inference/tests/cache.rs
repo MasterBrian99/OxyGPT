@@ -112,7 +112,7 @@ fn int8_generation() -> anyhow::Result<()> {
         assert_eq!(bytes, model.export_int8()?);
         assert!(Decoder::load(&bytes, &device).is_err());
         assert!(Decoder::load_int8(&bytes[..bytes.len() - 1], &device).is_err());
-        for field in ["orvaxis-i8-row-v1", "token.weight.scale", "I8"] {
+        for field in ["oxygpt-i8-row-v1", "token.weight.scale", "I8"] {
             let mut bad = bytes.clone();
             let pos = bad
                 .windows(field.len())

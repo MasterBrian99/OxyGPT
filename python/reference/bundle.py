@@ -22,14 +22,14 @@ def load_bundle(path: Path) -> tuple[GPT | Llama, Tokenizer]:
     if hashes != json.loads((path / "checksums.json").read_text()):
         raise ValueError("invalid bundle checksums")
     meta = json.loads((path / "metadata.json").read_text())
-    model_type = Llama if meta["architecture"] == "orvaxis-llama-v1" else GPT
+    model_type = Llama if meta["architecture"] == "oxygpt-llama-v1" else GPT
     quantized = meta["version"] == 2 and meta["dtype"] == SCHEME
     loader = load_int8 if quantized else model_type.load
     model = loader(path / "model.safetensors")
     tokenizer = Tokenizer.from_file(str(path / "tokenizer.json"))
     if (
         (not quantized and (meta["version"] != 1 or meta["dtype"] != "F32"))
-        or meta["architecture"] not in ("orvaxis-gpt-v1", "orvaxis-llama-v1")
+        or meta["architecture"] not in ("oxygpt-gpt-v1", "oxygpt-llama-v1")
         or not isinstance(model, model_type)
         or meta["parameters"] != sum(p.numel() for p in model.parameters())
         or asdict(model.cfg) != json.loads((path / "config.json").read_text())

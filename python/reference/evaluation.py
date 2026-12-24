@@ -30,7 +30,7 @@ from .shards import ShardDataset
 from .tokenizer import TokenizerArtifact
 
 FORMAT_VERSION = 1
-TOOL = "orvaxis-python-evaluation-reference"
+TOOL = "oxygpt-python-evaluation-reference"
 SPLIT = "validation"
 LN_2 = math.log(2.0)
 

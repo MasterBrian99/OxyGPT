@@ -3,7 +3,7 @@
   "fixture": "generation_mini",
   "context": 16,
   "vocab_size": 320,
-  "model_sha256": "0c6071d97bf3a6ff812a190e50bee372ffcff4016eb14399e9c911bb6fdbf866",
+  "model_sha256": "ea79ea82caed62027a17bf46b415a077789fe11197c0789fea2ac2090cdcce9a",
   "tokenizer_sha256": "09823510c55f1f9740d9ff5683a7ce07d56eec771a966e2b1e99c6cea9c46fc3",
   "eos_token_id": 3,
   "cases": [
